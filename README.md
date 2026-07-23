@@ -22,7 +22,7 @@ Construyo soluciones eficientes, automatizo procesos y diseño arquitecturas de 
 
 ## 📊 Estadísticas
 
-![Zaiko's GitHub stats](https://github-readme-stats.vercel.app/api?username=Zaikovc&show_icons=true&theme=tokyonight)
+![Zaiko's GitHub Streak](https://streak-stats.demolab.com?user=Zaikovc&theme=tokyonight)
 
 ## 📫 Contacto
 
