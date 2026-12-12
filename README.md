@@ -1,6 +1,3 @@
-<!-- Banner opcional: sube banner.png a este repositorio y deja esta línea -->
-![Miguel Valenzuela – Desarrollo web y automatización](banner.png)
-
 # Hola, soy Miguel Valenzuela 👋
 
 ### Desarrollador Web y de Automatizaciones · Estudiante de Ingeniería Civil en Computación e Informática (UCN)
