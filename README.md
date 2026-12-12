@@ -14,7 +14,7 @@ Construyo páginas, plataformas y sistemas digitales para empresas, y automatizo
 - 💼 **Desarrollador Full Stack y Automatización de Procesos** en **Venta Store** (desde 2025).
 - 🏗️ He desarrollado **más de 12 plataformas internas** que gestionan la operación completa de la empresa, con más de **$1.000 millones CLP en ventas mensuales**.
 - ⚡ Automatizo procesos con **n8n** e integración de **APIs REST**: de horas a segundos.
-- 🎓 3.er año de Ingeniería Civil en Computación e Informática en la **Universidad Católica del Norte** · Ayudante de Programación (Python).
+- 🎓 4.º año de Ingeniería Civil en Computación e Informática en la **Universidad Católica del Norte** · Ayudante de Programación (Python).
 - 📍 Región de Coquimbo, Chile · Trabajo con clientes de todo Chile y en remoto.
 
 ## 📌 Proyectos destacados
